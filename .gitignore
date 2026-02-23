@@ -1,0 +1,43 @@
+# ========================
+# Dataset
+# ========================
+*.csv
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+sdist/
+wheels/
+.eggs/
+lib/
+lib64/
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ========================
+# OS / Logs
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+logs/
